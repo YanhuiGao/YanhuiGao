@@ -2,9 +2,9 @@
 
 ## About me
 
-I’m Yanhui, an AI Software Development student at Algonquin College in Ottawa. Before studying AI, I worked on financial risk analysis at OSFI and reporting automation at Statistics Canada.
+I’m Yanhui, an AI Software Development student at Algonquin College in Ottawa. My professional background includes data analytics and financial risk analysis at OSFI, and business intelligence and automation at Statistics Canada.
 
-I’m interested in what happens after a model makes a prediction. Who gets missed? When should a system ask for permission? Those questions shape how I build and evaluate AI applications.
+I’ve always been drawn to the idea of intelligence, both artificial and business. What interests me most is how we can use data and knowledge to understand complex problems, discover patterns and make better decisions. I enjoy exploring how AI can extend these capabilities and building software that puts them to practical use.
 
 ## Featured projects
 
@@ -87,7 +87,7 @@ I built ETL pipelines for regulatory datasets exceeding 100 GB using SQL, PySpar
 
 *BI & Analytical Tools Support*
 
-I automated Power BI report backups and scheduled refreshes using PowerShell and REST APIs. I also tested report performance and built tools to help administrators manage user groups and gateways.
+I developed automation tools using PowerShell, Power Automate and Power BI REST APIs to manage user groups, gateways, report backups and scheduled data refreshes. I also tested and optimized Power BI report performance and developed troubleshooting tools for administrators.
 
 ## Education
 
