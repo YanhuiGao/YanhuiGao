@@ -32,9 +32,9 @@ I designed an AI coach for rehearsing difficult conversations. Role-specific pro
 
 ---
 
-<a href="https://github.com/YanhuiGao/ros2-hearing-speaking-llm-integration"><img align="left" width="36%" hspace="10" src="assets/03.jpg" alt="ROS 2 Intelligent Voice-Controlled Robot"></a>
+<a href="https://github.com/YanhuiGao/ros2-llm-voice-robot-control"><img align="left" width="36%" hspace="10" src="assets/03.jpg" alt="ROS 2 Intelligent Voice-Controlled Robot"></a>
 
-**[ROS 2 Intelligent Voice-Controlled Robot](https://github.com/YanhuiGao/ros2-hearing-speaking-llm-integration)**
+**[ROS 2 Intelligent Voice-Controlled Robot](https://github.com/YanhuiGao/ros2-llm-voice-robot-control)**
 
 I combined Whisper with rules and an LLM to distinguish conversation from movement requests. A separate controller limits which commands can run and for how long. I tested motion in Gazebo.
 
