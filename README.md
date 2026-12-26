@@ -22,18 +22,6 @@ I used PowerShell, Power Automate and Power BI REST APIs to automate report back
 
 ## Featured projects
 
-<a href="https://github.com/YanhuiGao/ml-model-drift-audit"><img align="left" width="36%" hspace="10" src="assets/01.jpg" alt="Machine Learning Model Drift Audit"></a>
-
-**[Machine Learning Model Drift Audit](https://github.com/YanhuiGao/ml-model-drift-audit)**
-
-I audited an early warning model using 8,100 simulated student records. As accuracy rose, recall fell from 89.72% to 51.38%. I checked 14 inputs for drift and recommended pausing automated alerts while keeping advisor-led outreach in place.
-
-<sub><strong>Python · SciPy · Statistical testing · Model risk</strong></sub>
-
-<br clear="both">
-
----
-
 <a href="https://github.com/YanhuiGao/difficult-conversation-preparation-coach"><img align="left" width="36%" hspace="10" src="assets/02.jpg" alt="Difficult Conversation Preparation Coach"></a>
 
 **[Difficult Conversation Preparation Coach](https://github.com/YanhuiGao/difficult-conversation-preparation-coach)** <em>· Design &amp; prototyping</em>
@@ -41,6 +29,18 @@ I audited an early warning model using 8,100 simulated student records. As accur
 Should a simulated manager know your private fallback plan? I designed Conversation Compass to keep private notes separate from rehearsal dialogue. I prototyped checks for disclosures and invented quotes, and designed an evaluation plan for fairness, privacy and reliability.
 
 <sub><strong>Agentic AI design · Context engineering · AI safety · Responsible AI</strong></sub>
+
+<br clear="both">
+
+---
+
+<a href="https://github.com/YanhuiGao/ml-model-drift-audit"><img align="left" width="36%" hspace="10" src="assets/01.jpg" alt="Machine Learning Model Drift Audit"></a>
+
+**[Machine Learning Model Drift Audit](https://github.com/YanhuiGao/ml-model-drift-audit)**
+
+I audited an early warning model using 8,100 simulated student records. As accuracy rose, recall fell from 89.72% to 51.38%. I checked 14 inputs for drift and recommended pausing automated alerts while keeping advisor-led outreach in place.
+
+<sub><strong>Python · SciPy · Statistical testing · Model risk</strong></sub>
 
 <br clear="both">
 
