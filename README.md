@@ -2,11 +2,13 @@
 
 ## About me
 
-I’m Yanhui, an AI Software Development student at Algonquin College in Ottawa. I previously worked in data analytics and business intelligence at OSFI and Statistics Canada, two Canadian federal institutions.
+I’m Yanhui, an AI Software Development student at Algonquin College in Ottawa, with a background in business intelligence, computing technology and electrical engineering.
 
-What I enjoy most about BI is tracing an unexpected number on a dashboard back to the underlying data. I bring that same curiosity to AI. How can a model become more accurate and still miss more students who need support? When a robot hears “move closer,” how does it know which way to go?
+What draws me to both AI and BI is the opportunity to understand how things work and use that understanding to make better decisions.
 
-Here I share the code, experiments and findings behind those projects.
+Sometimes that starts with an unexpected number on a dashboard. Other times, it’s a model that becomes more accurate while missing more students who need support, or a robot that needs to distinguish a casual conversation from a request to move.
+
+I enjoy working through these questions, building applications and sharing what I learn along the way.
 
 ## Professional experience
 
