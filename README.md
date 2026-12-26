@@ -84,11 +84,13 @@ I analyzed 2,268 webcam frames to understand why a gesture-controlled robot coul
 
 | Area | Tools and methods |
 | --- | --- |
-| **Applied AI** | Large language models, prompt engineering, NLP, computer vision, AI safety, Responsible AI |
-| **Machine learning & statistics** | scikit-learn, SciPy, neural networks, statistical testing, model validation, drift detection |
-| **Data analytics & engineering** | Python, SQL, pandas, NumPy, PySpark, ETL, Azure Synapse Analytics, Azure Machine Learning |
-| **Business intelligence** | Power BI, DAX, Power Query, Tableau, data modeling, dashboard development |
-| **Software & systems** | FastAPI, PostgreSQL, REST APIs, Docker, Linux, Git, ROS 2 |
+| **Artificial intelligence** | Generative AI, large language models (LLMs), AI agents, RAG, prompt engineering, NLP, computer vision, AI safety, Responsible AI |
+| **Machine learning & statistics** | scikit-learn, SciPy, neural networks, feature engineering, hyperparameter tuning, hypothesis testing, model evaluation, drift detection |
+| **Data analytics & programming** | Python, SQL, R, SAS, MATLAB, PySpark, pandas, NumPy, Matplotlib, data quality assessment |
+| **Business intelligence** | Power BI, DAX, Power Query, Excel, Tableau, data modeling, data visualization, dashboard development |
+| **Cloud & data platforms** | Azure Synapse Analytics, Azure Machine Learning, Azure Data Lake, Microsoft Fabric, SQL Server, Azure SQL Database, PostgreSQL, ETL |
+| **Application development & automation** | FastAPI, REST APIs, Streamlit, PowerShell, Power Automate, Docker, Git, Linux |
+| **AI integration & robotics** | Ollama, Groq, Whisper, OpenCV, MediaPipe, ROS 2, speech recognition, gesture recognition, motion control |
 
 ## Education
 
